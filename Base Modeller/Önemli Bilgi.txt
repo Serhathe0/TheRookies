@@ -1,0 +1,1 @@
+Bu modeller ödevi yanlış yorumalyıp başta düzenleme yaptığımız base modellerdir Yıldız Hoca tarafından yüklenmesi istendiği için yüklenmiştir.
